@@ -1,0 +1,5 @@
+{
+  "name": "Evently Calendar",
+  "description": "A modern calendar application with event tracking, categories, and countdowns.",
+  "requestFramePermissions": []
+}
